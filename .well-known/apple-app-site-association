@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["VYZCR8H5D6.com.gzlabs.conteo"],
+        "components": [
+          { "/": "/conteo/join*", "comment": "Group invites; the payload is in the fragment" },
+          { "/": "/conteo/add*", "comment": "Contact links (one-on-ones); the payload is in the fragment" }
+        ]
+      }
+    ]
+  }
+}
