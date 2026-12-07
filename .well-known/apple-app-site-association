@@ -4,8 +4,10 @@
       {
         "appIDs": ["VYZCR8H5D6.com.gzlabs.conteo"],
         "components": [
-          { "/": "/conteo/join*", "comment": "Group invites; the payload is in the fragment" },
-          { "/": "/conteo/add*", "comment": "Contact links (one-on-ones); the payload is in the fragment" }
+          { "/": "/conteo/join*", "comment": "Old group invite links; the payload is in the fragment" },
+          { "/": "/conteo/add*", "comment": "Old contact links; the payload is in the fragment" },
+          { "/": "/conteo/en/join*", "comment": "Old English invite page" },
+          { "/": "/conteo/en/add*", "comment": "Old English contact page" }
         ]
       }
     ]

@@ -3,80 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<title>Privacidad: Conteo</title>
-<meta name="description" content="Política de privacidad de Conteo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500&family=Chivo:wght@400;500;700;900&display=swap">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css">
-<script src="../site.js" defer></script>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://conteo.gz-labs.io/privacy/">
+<link rel="canonical" href="https://conteo.gz-labs.io/privacy/">
+<title>Conteo</title>
+<script src="/conteo/redirect.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
-<div class="wrap">
-<header class="top">
-  <a class="brand" href="../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="tile" width="100" height="100" rx="22.4"/><g transform="translate(-3.5 1.5) rotate(-5 40 50)"><polygon class="ha" points="29.0,19.0 50.0,19.0 52.4,24.2 47.6,29.3 52.4,34.5 47.6,39.7 52.4,44.8 47.6,50.0 52.4,55.2 47.6,60.3 52.4,65.5 47.6,70.7 52.4,75.8 50.0,81.0 44.8,78.6 39.5,83.4 34.2,78.6 29.0,81.0"/><g class="ia"><rect x="35" y="29" width="11" height="3.6" rx="1.8"/><rect x="35" y="39" width="8" height="3.6" rx="1.8"/><rect x="35" y="49" width="11" height="3.6" rx="1.8"/></g></g><g transform="translate(3.5 -1.5) rotate(5 60 50)"><polygon class="hb" points="71.0,19.0 50.0,19.0 52.4,24.2 47.6,29.3 52.4,34.5 47.6,39.7 52.4,44.8 47.6,50.0 52.4,55.2 47.6,60.3 52.4,65.5 47.6,70.7 52.4,75.8 50.0,81.0 55.2,83.4 60.5,78.6 65.8,83.4 71.0,81.0"/><g class="ib"><rect x="55" y="29" width="9" height="3.6" rx="1.8"/><rect x="55" y="39" width="10" height="3.6" rx="1.8"/><rect x="55" y="49" width="7" height="3.6" rx="1.8"/></g></g></svg><span>Conteo</span></a>
-  <a class="lang" href="../en/privacy/" hreflang="en" lang="en">English</a>
-</header>
-<main id="main" class="policy">
-  <h1>Política de privacidad</h1>
-  <p class="lead">Vigente desde el 3 de noviembre de 2026.</p>
-  <p>Conteo es una app gratuita y de código abierto de gz-labs para dividir gastos entre amigos. Está hecha para que nadie fuera de tu grupo, ni siquiera gz-labs, pueda leer lo que anotas.</p>
-
-  <h2>Lo corto</h2>
-  <ul>
-    <li>No hay cuentas. No pedimos nombre, correo, teléfono ni contraseña.</li>
-    <li>gz-labs no recoge datos personales, ni analítica, ni publicidad, ni rastreadores.</li>
-    <li>Los gastos y nombres de tu grupo viajan cifrados de extremo a extremo. Solo los teléfonos del grupo tienen la clave.</li>
-  </ul>
-
-  <h2>Dónde viven tus datos</h2>
-  <p>Los gastos, los nombres que pones a la gente y los grupos se guardan en tu teléfono. Para que el resto del grupo vea los cambios, la app los cifra en tu teléfono y los manda a unos pocos relés: servidores pequeños que solo guardan y reenvían esos paquetes cifrados.</p>
-
-  <h2>Qué ven los relés</h2>
-  <p>Los relés no pueden leer tus gastos ni tus nombres. Sí ven:</p>
-  <ul>
-    <li>Los paquetes cifrados y su tamaño.</li>
-    <li>Una etiqueta de grupo: un identificador aleatorio que sirve para entregar los paquetes al grupo correcto. No revela quién está en el grupo ni de qué se trata.</li>
-    <li>Cuándo se manda o se pide cada paquete.</li>
-    <li>La dirección IP de tu teléfono mientras está conectado, como cualquier servidor de internet.</li>
-  </ul>
-  <p>Los relés guardan los paquetes cifrados para que los teléfonos se pongan al día, pero no pueden leerlos.</p>
-
-  <h2>Copia de seguridad en iCloud</h2>
-  <p>Si tienes iCloud activado, la app guarda una copia de tus datos en la base de datos privada de iCloud de tu cuenta de Apple. Esa copia es tuya: gz-labs no puede verla. La administra Apple según su propia política de privacidad, y puedes borrarla desde los ajustes de iCloud.</p>
-
-  <h2>Avisos de cambios</h2>
-  <p>Para avisarle a tu teléfono que hay algo nuevo en un grupo, la app usa la base de datos pública de CloudKit de Apple. Allí solo guarda un registro de aviso con la etiqueta de grupo y la hora del último cambio. No tiene gastos, nombres ni nada que te identifique.</p>
-
-  <h2>Invitaciones</h2>
-  <p>Un enlace de invitación lleva la clave del grupo en la parte que va después del signo #. Los navegadores nunca mandan esa parte a ningún servidor, y la página de invitación no la envía a ningún lado. Quien te invitó tiene que aprobarte antes de que entres al grupo.</p>
-
-  <h2>Niños</h2>
-  <p>Conteo no está dirigida a menores de 13 años y no recoge datos de nadie, menores incluidos.</p>
-
-  <h2>Tus derechos</h2>
-  <p>Como gz-labs no tiene datos personales tuyos, no hay nada que pedirnos que corrijamos o borremos. Para borrar todo, elimina la app y, si quieres, la copia de iCloud. Puedes salir de un grupo desde la app.</p>
-
-  <h2>Cambios a esta política</h2>
-  <p>Si la cambiamos, publicamos la nueva versión en esta página con su fecha.</p>
-
-  <h2>Contacto</h2>
-  <p>¿Preguntas? <a href="https://github.com/gz-labs" data-repo data-repo-path="/issues">Abre un issue en GitHub</a>.</p>
-</main>
-<footer>
-  <nav aria-label="Más">
-    <a href="../">Qué es Conteo</a>
-    <a href="../privacy/">Privacidad</a>
-    <a href="https://github.com/gz-labs" data-repo>Código fuente</a>
-  </nav>
-  <p>Conteo es gratis y de código abierto. Hecho por gz-labs en Colombia.</p>
-</footer>
-</div>
+<p>Conteo se mudó a <a href="https://conteo.gz-labs.io/privacy/">conteo.gz-labs.io</a>.</p>
+<p lang="en">Conteo moved to <a href="https://conteo.gz-labs.io/privacy/">conteo.gz-labs.io</a>.</p>
 </body>
 </html>
